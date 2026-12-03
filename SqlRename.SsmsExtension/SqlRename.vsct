@@ -29,7 +29,7 @@ along with this program.  If not, see <https://www.gnu.org/licenses/>.
 		<Button guid="guidSqlRenameCommandSet" id="RenameCommand" type="Button" priority="0x0100">
 		<Parent guid="guidSqlRenameCommandSet" id="SqlRenameGroup" />
 		<Strings>
-		  <ButtonText>Rename SQL Identifier</ButtonText>
+		  <ButtonText>Hayes Workshop: Rename SQL Identifier</ButtonText>
 		</Strings>
 	  </Button>
 	</Buttons>

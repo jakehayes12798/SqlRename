@@ -1,4 +1,4 @@
-# SQL Rename SSMS extension
+# Hayes Workshop: SQL Rename for SSMS
 
 This project is the SSMS adapter for the `RenameEngine`. It reads the active query editor buffer, so it supports unsaved tabs such as `SQLQuery2.sql*`.
 
@@ -19,7 +19,7 @@ The output is `bin\Debug\vs17_14\SqlRename.SsmsExtension.vsix`. Close SSMS, then
 
 Microsoft does not support third-party SSMS extensions, so test installation, removal, and command behavior against the SSMS version you use.
 
-The first version adds a command named **Rename SQL Identifier**. It prompts for the source and target names, previews the number of token changes, and applies the complete edit to the active query editor.
+The first version adds a command named **Hayes Workshop: Rename SQL Identifier**. It prompts for the source and target names, previews the number of token changes, and applies the complete edit to the active query editor.
 
 ## License
 

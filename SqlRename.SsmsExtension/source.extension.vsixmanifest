@@ -18,9 +18,11 @@ along with this program.  If not, see <https://www.gnu.org/licenses/>.
 -->
 <PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
   <Metadata>
-	<Identity Id="SqlRename.SsmsExtension" Version="0.1.0" Language="en-US" Publisher="Jake Hayes" />
-	<DisplayName>SQL Rename</DisplayName>
+	<Identity Id="SqlRename.SsmsExtension" Version="0.1.1" Language="en-US" Publisher="Jake Hayes" />
+	<DisplayName>Hayes Workshop: SQL Rename</DisplayName>
 	<Description xml:space="preserve">Semantically rename local T-SQL identifiers in the active SSMS query editor.</Description>
+	<License>LICENSE.txt</License>
+	<Icon>assets\icon.png</Icon>
   </Metadata>
   <Installation>
 	<InstallationTarget Id="Microsoft.VisualStudio.Ssms" Version="[22.0,)" />

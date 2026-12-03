@@ -58,7 +58,7 @@ function activate(context) {
         target: target.trim()
       });
     } catch (error) {
-      await vscode.window.showErrorMessage(`SQL Rename: ${error.message}`);
+      await vscode.window.showErrorMessage(`Hayes Workshop: ${error.message}`);
       return;
     }
 
@@ -90,7 +90,7 @@ function activate(context) {
       }
     });
     if (!applied) {
-      await vscode.window.showErrorMessage('SQL Rename could not apply the edits.');
+      await vscode.window.showErrorMessage('Hayes Workshop could not apply the edits.');
     }
   }));
 }

@@ -4,6 +4,8 @@ A local, conservative T-SQL identifier renamer. It parses SQL with Microsoft's S
 
 The repository also contains an [SSMS 22 extension](SqlRename.SsmsExtension/README.md) and a [VS Code extension](SqlRename.VsCode/README.md). Both use the same rename engine.
 
+The extension family uses the [Hayes Workshop name and visual system](BRAND.md).
+
 ## Build
 
 ```powershell

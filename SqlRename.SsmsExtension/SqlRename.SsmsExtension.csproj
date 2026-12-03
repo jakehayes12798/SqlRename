@@ -43,7 +43,9 @@ along with this program.  If not, see <https://www.gnu.org/licenses/>.
   </ItemGroup>
 
   <ItemGroup>
-    <Content Include="..\LICENSE" Link="LICENSE" IncludeInVSIX="true" />
+    <Content Include="LICENSE.txt" IncludeInVSIX="true" />
+    <Content Include="..\SqlRename.VsCode\assets\icon.png"
+             Link="assets\icon.png" IncludeInVSIX="true" />
     <Content Include="..\SqlRename.VsCode\THIRD_PARTY_LICENSES\SqlScriptDOM-MIT.txt"
              Link="THIRD_PARTY_LICENSES\SqlScriptDOM-MIT.txt" IncludeInVSIX="true" />
   </ItemGroup>

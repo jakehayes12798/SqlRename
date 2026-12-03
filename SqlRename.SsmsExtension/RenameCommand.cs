@@ -104,7 +104,7 @@ internal sealed class RenameCommand
 
         var preview = $"Apply {result.Changes.Count} rename(s)?\n\n" +
             string.Join(Environment.NewLine, result.Changes);
-        if (MessageBox.Show(preview, "SQL Rename", MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes)
+        if (MessageBox.Show(preview, "Hayes Workshop: SQL Rename", MessageBoxButtons.YesNo, MessageBoxIcon.Question) != DialogResult.Yes)
         {
             return;
         }
@@ -147,5 +147,5 @@ internal sealed class RenameCommand
     }
 
     private static void ShowError(string message) =>
-        MessageBox.Show(message, "SQL Rename", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+        MessageBox.Show(message, "Hayes Workshop: SQL Rename", MessageBoxButtons.OK, MessageBoxIcon.Warning);
 }

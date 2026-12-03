@@ -1,6 +1,6 @@
 {
-  "name": "sql-rename",
-  "displayName": "SQL Rename",
+  "name": "hayes-workshop-sql-rename",
+  "displayName": "Hayes Workshop: SQL Rename",
   "description": "Safely rename local T-SQL identifiers in the active editor.",
   "version": "0.1.0",
   "license": "GPL-3.0-or-later",
@@ -16,6 +16,12 @@
     "vscode": "^1.74.0"
   },
   "categories": ["Other"],
+  "keywords": ["sql", "tsql", "rename", "refactor", "scriptdom"],
+  "icon": "assets/icon.png",
+  "galleryBanner": {
+    "color": "#14232E",
+    "theme": "dark"
+  },
   "main": "./extension.js",
   "extensionKind": ["ui"],
   "contributes": {
@@ -23,7 +29,7 @@
       {
         "command": "sqlRename.renameIdentifier",
         "title": "Rename SQL Identifier",
-        "category": "SQL Rename"
+        "category": "Hayes Workshop"
       }
     ],
     "menus": {
