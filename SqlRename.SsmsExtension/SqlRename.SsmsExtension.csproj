@@ -1,12 +1,12 @@
-<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.VisualStudio.Sdk.Build/18.11.1098">
   <PropertyGroup>
-	<TargetFramework>net472</TargetFramework>
+	<TargetFramework>vs17_14</TargetFramework>
 	<LangVersion>latest</LangVersion>
 	<ImplicitUsings>enable</ImplicitUsings>
 	<Nullable>enable</Nullable>
 	<RootNamespace>SqlRename.SsmsExtension</RootNamespace>
 	<AssemblyName>SqlRename.SsmsExtension</AssemblyName>
-	<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+	<ExtensionType>VSSDK</ExtensionType>
 	<IncludeAssemblyInVSIXContainer>true</IncludeAssemblyInVSIXContainer>
 	<IncludeDebugSymbolsInVSIXContainer>false</IncludeDebugSymbolsInVSIXContainer>
 	<IncludeDebugTypeInVSIXContainer>false</IncludeDebugTypeInVSIXContainer>
@@ -17,15 +17,11 @@
 
   <ItemGroup>
 	<Reference Include="System.Windows.Forms" />
-	<PackageReference Include="Microsoft.VisualStudio.Sdk" Version="17.10.40171" />
-	<PackageReference Include="Microsoft.VisualStudio.Interop" Version="17.10.40170" />
-	<PackageReference Include="Microsoft.VSSDK.BuildTools" Version="17.10.2185" PrivateAssets="All" />
 	<PackageReference Include="Microsoft.SqlServer.TransactSql.ScriptDom" Version="161.8901.0" />
   </ItemGroup>
 
   <ItemGroup>
 	<Compile Include="..\RenameEngine.cs" Link="RenameEngine.cs" />
-	<VSCTCompile Include="SqlRename.vsct" />
-	<None Include="source.extension.vsixmanifest" />
+	<VSCTCompile Update="SqlRename.vsct" />
   </ItemGroup>
 </Project>
