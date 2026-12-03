@@ -20,3 +20,7 @@ The output is `bin\Debug\vs17_14\SqlRename.SsmsExtension.vsix`. Close SSMS, then
 Microsoft does not support third-party SSMS extensions, so test installation, removal, and command behavior against the SSMS version you use.
 
 The first version adds a command named **Rename SQL Identifier**. It prompts for the source and target names, previews the number of token changes, and applies the complete edit to the active query editor.
+
+## License
+
+SQL Rename is licensed under the [GNU General Public License version 3 or later](../LICENSE). Copyright (C) 2026 Jacob Hayes. The VSIX includes Microsoft's separate MIT notice for the bundled ScriptDom library.
