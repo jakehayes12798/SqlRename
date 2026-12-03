@@ -97,7 +97,7 @@ internal sealed class RenameCommand
         try
         {
             ErrorHandler.ThrowOnFailure(buffer.ReplaceLines(
-                0, 0, lastLine, lastIndex, textHandle, result.Text.Length, out _));
+                0, 0, lastLine, lastIndex, textHandle, result.Text.Length, new TextSpan[1]));
         }
         finally
         {

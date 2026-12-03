@@ -1,4 +1,8 @@
 using Microsoft.SqlServer.TransactSql.ScriptDom;
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
 
 namespace SqlRename;
 
@@ -13,8 +17,8 @@ public sealed class RenameEngine
 {
     public RenameResult Rename(string sql, IReadOnlyDictionary<string, string> renames)
     {
-        ArgumentNullException.ThrowIfNull(sql);
-        ArgumentNullException.ThrowIfNull(renames);
+        if (sql is null) throw new ArgumentNullException(nameof(sql));
+        if (renames is null) throw new ArgumentNullException(nameof(renames));
 
         var parser = new TSql160Parser(initialQuotedIdentifiers: true);
         using var reader = new StringReader(sql);
@@ -44,7 +48,7 @@ public sealed class RenameEngine
                 continue;
             }
 
-            if (rename.Key.StartsWith('#'))
+            if (rename.Key.StartsWith("#", StringComparison.Ordinal))
             {
                 AddTemporaryTableChanges(tokens, rename.Key, rename.Value, changes);
             }
