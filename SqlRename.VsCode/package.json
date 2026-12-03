@@ -3,9 +3,14 @@
   "displayName": "SQL Rename",
   "description": "Safely rename local T-SQL identifiers in the active editor.",
   "version": "0.1.0",
+  "license": "GPL-3.0-or-later",
   "publisher": "jakehayes12798",
   "author": {
     "name": "Jake Hayes"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jakehayes12798/SqlRename.git"
   },
   "engines": {
     "vscode": "^1.74.0"

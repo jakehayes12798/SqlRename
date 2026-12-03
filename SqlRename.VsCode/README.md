@@ -23,3 +23,7 @@ The VS Code package is separate from the SSMS VSIX. Its author is **Jake Hayes**
 - Alias renames require an explicit `AS alias` declaration and update qualified references such as `alias.Column`.
 - Dynamic SQL is treated as text and is not rewritten.
 - The extension runs the local .NET engine; it does not send SQL to a service or execute it.
+
+## License
+
+SQL Rename is licensed under the [GNU General Public License version 3 or later](LICENSE). Copyright (C) 2026 Jacob Hayes. The bundled Microsoft ScriptDom library retains its [MIT license](THIRD_PARTY_LICENSES/SqlScriptDOM-MIT.txt).

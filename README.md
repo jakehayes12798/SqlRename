@@ -24,6 +24,10 @@ Temporary-table renames replace all references to the exact temporary-table iden
 
 The tool writes a new output file and never executes the SQL.
 
+## License
+
+SQL Rename is licensed under the [GNU General Public License version 3 or later](LICENSE). Copyright (C) 2026 Jacob Hayes. The bundled Microsoft ScriptDom library retains its own MIT license; see the third-party notice in the VS Code extension package.
+
 ## Current limitations
 
 - Alias declarations without `AS` are reported as warnings and are not changed.
