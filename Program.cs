@@ -1,5 +1,36 @@
 using System.Text.Json;
+using System.Text;
 using SqlRename;
+
+if (args.Length == 1 && args[0] == "--stdio")
+{
+    try
+    {
+        Console.InputEncoding = new UTF8Encoding(false);
+        Console.OutputEncoding = new UTF8Encoding(false);
+        var request = JsonSerializer.Deserialize<StdioRequest>(
+            await Console.In.ReadToEndAsync(),
+            new JsonSerializerOptions { PropertyNameCaseInsensitive = true })
+            ?? throw new InvalidOperationException("No rename request was provided.");
+        var result = new RenameEngine().Rename(
+            request.Text ?? throw new InvalidOperationException("SQL text is required."),
+            new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)
+            {
+                [request.Source ?? throw new InvalidOperationException("Source identifier is required.")] =
+                    request.Target ?? throw new InvalidOperationException("Target identifier is required.")
+            });
+        Console.Write(JsonSerializer.Serialize(result, new JsonSerializerOptions
+        {
+            PropertyNamingPolicy = JsonNamingPolicy.CamelCase
+        }));
+        return 0;
+    }
+    catch (Exception ex) when (ex is InvalidOperationException or JsonException or ArgumentException)
+    {
+        Console.Error.WriteLine(ex.Message);
+        return 1;
+    }
+}
 
 if (args.Length < 2)
 {
@@ -54,3 +85,5 @@ catch (Exception ex) when (ex is IOException or InvalidOperationException or Jso
     Console.Error.WriteLine(ex.Message);
     return 1;
 }
+
+internal sealed record StdioRequest(string? Text, string? Source, string? Target);

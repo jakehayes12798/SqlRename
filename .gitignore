@@ -1,3 +1,7 @@
 /SqlRename.SsmsExtension/obj
 /obj
+/bin
 /SqlRename.SsmsExtension/bin
+/SqlRename.VsCode/engine
+/SqlRename.VsCode/node_modules
+/SqlRename.VsCode/*.vsix

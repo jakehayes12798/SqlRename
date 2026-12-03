@@ -1,0 +1,42 @@
+{
+  "name": "sql-rename",
+  "displayName": "SQL Rename",
+  "description": "Safely rename local T-SQL identifiers in the active editor.",
+  "version": "0.1.0",
+  "publisher": "jakehayes12798",
+  "author": {
+    "name": "Jake Hayes"
+  },
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": ["Other"],
+  "main": "./extension.js",
+  "extensionKind": ["ui"],
+  "contributes": {
+    "commands": [
+      {
+        "command": "sqlRename.renameIdentifier",
+        "title": "Rename SQL Identifier",
+        "category": "SQL Rename"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "sqlRename.renameIdentifier",
+          "when": "editorLangId == sql"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "build:engine": "node scripts/build-engine.js",
+    "vscode:prepublish": "npm run build:engine",
+    "package": "vsce package --no-dependencies",
+    "test": "npm run build:engine && node --test tests/*.test.js"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^3.6.0"
+  }
+}

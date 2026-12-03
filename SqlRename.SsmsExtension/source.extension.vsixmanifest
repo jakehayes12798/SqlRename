@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
   <Metadata>
-	<Identity Id="SqlRename.SsmsExtension" Version="0.1.0" Language="en-US" Publisher="Local" />
+	<Identity Id="SqlRename.SsmsExtension" Version="0.1.0" Language="en-US" Publisher="Jake Hayes" />
 	<DisplayName>SQL Rename</DisplayName>
 	<Description xml:space="preserve">Semantically rename local T-SQL identifiers in the active SSMS query editor.</Description>
   </Metadata>
   <Installation>
-	<InstallationTarget Id="Microsoft.VisualStudio.Shell.17.0" Version="[17.0,18.0)" />
+	<InstallationTarget Id="Microsoft.VisualStudio.Ssms" Version="[22.0,)" />
   </Installation>
 	<Prerequisites>
-	<Prerequisite Id="Microsoft.VisualStudio.Component.CoreEditor" Version="[17.0,18.0)" DisplayName="Visual Studio core editor" />
+	<Prerequisite Id="Microsoft.VisualStudio.Component.CoreEditor" Version="[17.0,)" DisplayName="Visual Studio core editor" />
   </Prerequisites>
   <Dependencies>
 	<Dependency Id="Microsoft.Framework.NDP" DisplayName=".NET Framework" Version="[4.7.2,)" />

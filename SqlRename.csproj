@@ -8,4 +8,7 @@
   <ItemGroup>
 	<PackageReference Include="Microsoft.SqlServer.TransactSql.ScriptDom" Version="161.8901.0" />
   </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="SqlRename.SsmsExtension/**/*.cs" />
+  </ItemGroup>
 </Project>

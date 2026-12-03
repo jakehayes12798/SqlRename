@@ -2,6 +2,8 @@
 
 A local, conservative T-SQL identifier renamer. It parses SQL with Microsoft's ScriptDom parser and rewrites identifier token ranges so comments, strings, whitespace, and formatting are preserved.
 
+The repository also contains an [SSMS 22 extension](SqlRename.SsmsExtension/README.md) and a [VS Code extension](SqlRename.VsCode/README.md). Both use the same rename engine.
+
 ## Build
 
 ```powershell
@@ -27,4 +29,3 @@ The tool writes a new output file and never executes the SQL.
 - Alias declarations without `AS` are reported as warnings and are not changed.
 - Dynamic SQL is intentionally treated as text and is not rewritten.
 - Renames are explicit; the tool does not guess names or infer business meaning.
-- The current implementation does not yet expose an SSMS command or preview UI.
